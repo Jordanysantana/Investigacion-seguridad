@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Investigación de Vulnerabilidades Web</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Investigación de Vulnerabilidades Web</h1>
+        <p>Inyección de base de datos • XSS • Fallos de validación • Manejo inseguro de sesiones</p>
+    </header>
+
+    <div class="container">
+
+        <section>
+            <h2>1. Inyección a Base de Datos (SQL Injection)</h2>
+            <p>
+                La inyección SQL es una vulnerabilidad que ocurre cuando una aplicación permite que datos 
+                ingresados por el usuario se combinen directamente con consultas SQL sin validación adecuada. 
+                Esto permite que un atacante manipule la consulta para acceder, modificar o eliminar información 
+                en la base de datos.
+            </p>
+            <p>
+                Se evita utilizando consultas preparadas, validación estricta y limitación de privilegios.
+            </p>
+        </section>
+
+        <section>
+            <h2>2. Cross-Site Scripting (XSS)</h2>
+            <p>
+                XSS permite a un atacante inyectar código JavaScript malicioso en una página vista por otros usuarios.
+                Esto puede robar cookies, modificar el contenido visualizado, o redirigir al usuario a sitios falsos.
+            </p>
+            <p>
+                Se previene aplicando sanitización de entradas, codificación de salida y cabeceras de seguridad
+                como <code>Content-Security-Policy</code>.
+            </p>
+        </section>
+
+        <section>
+            <h2>3. Fallos de Validación</h2>
+            <p>
+                Ocurren cuando una aplicación no comprueba correctamente los datos que recibe. Esto puede generar
+                errores lógicos, inyecciones, sobrecargas, o accesos no autorizados.
+            </p>
+            <p>
+                Las validaciones deben realizarse tanto del lado del cliente como del servidor, siempre siguiendo
+                reglas estrictas sobre el tipo, longitud y formato de los datos.
+            </p>
+        </section>
+
+        <section>
+            <h2>4. Manejo Inseguro de Sesiones</h2>
+            <p>
+                Una mala gestión de sesiones permite que un atacante pueda secuestrar la sesión de un usuario, 
+                especialmente si las cookies no están protegidas correctamente.
+            </p>
+            <p>
+                Las medidas de prevención incluyen uso de cookies seguras (<code>HttpOnly</code>, <code>Secure</code>),
+                regeneración de sesiones, expiración adecuada y evitar IDs predecibles.
+            </p>
+        </section>
+
+    </div>
+
+    <footer>
+        <p>© 2025 Jordany Santana - Investigaciones de Seguridad Web</p>
+    </footer>
+
+</body>
+</html>
